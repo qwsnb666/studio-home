@@ -15,7 +15,7 @@
   <header class="site-header">
     <a class="wordmark" href="#top" aria-label="Miura Studio home">miura<span>.</span></a>
     <nav aria-label="Main navigation">
-      <a href="#work">Selected work</a>
+      <a href="#work">Work</a>
       <a href="#services">Services</a>
       <a class="nav-contact" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
     </nav>
@@ -45,16 +45,12 @@
         <p>Useful, considered digital experiences<br>for people building something real.</p>
       </div>
       <div class="work-grid">
-        <a class="work-card work-cet" href="https://qwsnb666.github.io/cet4-review/" target="_blank" rel="noopener noreferrer">
-          <div class="work-visual cet-visual"><div class="study-window"><div class="window-bar"><i></i><i></i><i></i><span>study / today</span></div><div class="study-content"><span class="tiny-label">DAILY PRACTICE&nbsp; · &nbsp;DAY 12</span><strong>Build a little<br>every day.</strong><div class="progress-track"><i></i></div><small>12 of 30 sessions</small></div></div><span class="visual-number">01</span></div>
-          <div class="work-meta"><div><h3>CET-4 Review App</h3><p>Learning tool · Product design</p></div><span class="arrow-link" aria-label="Open CET-4 Review App">↗</span></div>
-        </a>
         <a class="work-card work-bay" href="../azure-bay-stay/">
-          <div class="work-visual bay-visual"><div class="bay-sun"></div><div class="bay-hill hill-back"></div><div class="bay-hill hill-front"></div><div class="bay-copy"><span>YOUR COASTAL PAUSE</span><b>Somewhere<br>to exhale.</b><i>DISCOVER THE STAY&nbsp; ↗</i></div><span class="visual-number">02</span></div>
+          <div class="work-visual bay-visual"><img class="work-img" src="cover-1-azure.png" width="1280" height="800" loading="lazy" decoding="async" alt="Azure Bay Stay website screenshot"><span class="visual-number">01</span></div>
           <div class="work-meta"><div><h3>Azure Bay Stay</h3><p>Hospitality · Booking website</p></div><span class="arrow-link" aria-label="Open Azure Bay Stay">↗</span></div>
         </a>
         <a class="work-card work-forge" href="../forge-coaching/">
-          <div class="work-visual forge-visual"><span class="forge-mark">F<span>/</span></span><div class="forge-lines"></div><div class="forge-copy"><span>FORGE COACHING</span><b>Build your<br>next chapter.</b><i>COACHING FOR WHAT'S NEXT</i></div><span class="visual-number">03</span></div>
+          <div class="work-visual forge-visual"><img class="work-img" src="cover-2-forge.png" width="1280" height="800" loading="lazy" decoding="async" alt="FORGE Coaching website screenshot"><span class="visual-number">02</span></div>
           <div class="work-meta"><div><h3>FORGE Coaching</h3><p>Personal growth · Brand &amp; web</p></div><span class="arrow-link" aria-label="Open FORGE Coaching">↗</span></div>
         </a>
       </div>
@@ -62,7 +58,7 @@
 
     <section class="services-section" id="services" aria-labelledby="services-title">
       <div class="section-wrap services-inner">
-        <div class="section-heading services-heading"><div><p class="eyebrow">Clear scope. Thoughtful craft.</p><h2 id="services-title">Good work,<br><span class="serif-line">made simple.</span></h2></div><p>Every project includes the full source code<br>and a handoff you can actually use.</p></div>
+        <div class="section-heading services-heading"><div><p class="eyebrow">Clear scope. Thoughtful craft.</p><h2 id="services-title">Good work,<br><span class="serif-line">made simple.</span></h2></div><p>Every project includes the full source code <br>and a handoff you can actually use.</p></div>
         <div class="service-list">
           <article class="service-row"><span class="service-number">01</span><div class="service-name"><h3>Landing Page</h3><p>A focused home for your next idea.</p></div><p class="service-timing">3 days</p><p class="service-price">$85</p></article>
           <article class="service-row"><span class="service-number">02</span><div class="service-name"><h3>Business Site</h3><p>A polished presence for your business.</p></div><p class="service-timing">5 days</p><p class="service-price">$180</p></article>
@@ -73,12 +69,59 @@
     </section>
 
     <section class="contact-section section-wrap" id="contact" aria-labelledby="contact-title">
-      <div><p class="eyebrow">Have a good one in mind?</p><h2 id="contact-title">Let's make<br><span class="serif-line">it happen.</span></h2></div>
-      <div class="contact-detail"><p>Tell us what you're building. We'll take it from there.</p><a href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a><small>Email address placeholder</small></div>
+      <div><p class="eyebrow">Have a good one in mind?</p><h2 id="contact-title">Let's make<br><span class="serif-line">it happen.</span></h2><div class="contact-detail"><p>Tell us what you're building. We'll take it from there.</p></div></div>
+      <div class="contact-form">
+        <form class="form" id="enquiry" novalidate>
+          <h3 class="form__title">Project enquiry</h3>
+
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+            <p class="field__err" id="name-err" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-err">
+            <p class="field__err" id="email-err" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="business">Business type</label>
+            <select id="business" name="business" required aria-describedby="business-err">
+              <option value="">Choose one…</option>
+              <option value="Online shop">Online shop</option>
+              <option value="Local business">Local business</option>
+              <option value="Product / SaaS">Product / SaaS</option>
+              <option value="Creative / portfolio">Creative / portfolio</option>
+              <option value="Something else">Something else</option>
+            </select>
+            <p class="field__err" id="business-err" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="message">What do you need?</label>
+            <textarea id="message" name="message" rows="4" required aria-describedby="message-err"></textarea>
+            <p class="field__err" id="message-err" hidden></p>
+          </div>
+
+          <button class="btn-submit" type="submit">Send enquiry</button>
+          <p class="form__hint">Demo form: nothing is sent — your details stay in this browser tab.</p>
+        </form>
+
+        <div class="confirm" id="confirm" hidden role="status" aria-live="polite">
+          <p class="confirm__badge">Enquiry received</p>
+          <h3 class="confirm__title">Thanks, <span id="confirm-name">friend</span>.</h3>
+          <p class="confirm__text">This is a demo, so nothing was sent — but here is what would have gone out:</p>
+          <dl class="confirm__list" id="confirm-list"></dl>
+          <button class="btn-submit btn-submit--outline" type="button" id="again">Send another enquiry</button>
+        </div>
+      </div>
       <span class="contact-spark" aria-hidden="true">✳</span>
     </section>
   </main>
 
   <footer class="site-footer"><a class="wordmark" href="#top">miura<span>.</span></a><p>© 2026 Miura Studio</p><p>Demo portfolio · Concept work</p><a href="#top" class="back-top">Back to top ↑</a></footer>
+  <script src="app.js" defer></script>
 </body>
 </html>
